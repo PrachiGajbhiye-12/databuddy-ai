@@ -1,0 +1,501 @@
+date,item,qty,price,city
+2026-11-21,Chawal 5kg,3,400,Pune
+2026-11-16,Atta 5kg,4,250,Bhopal
+2026-11-29,Biscuit,5,20,Jabalpur
+2026-11-16,Atta 5kg,5,250,Bhopal
+2026-11-07,Tel 1L,2,180,Hyderabad
+2026-11-23,Atta 5kg,4,250,Pune
+2026-11-18,Chawal 5kg,6,400,Pune
+2026-11-18,Chawal 5kg,6,400,Hyderabad
+2026-11-07,Chawal 5kg,1,400,Bhopal
+2026-11-27,Chai 250g,7,120,Bhopal
+2026-11-16,Atta 5kg,4,250,Pune
+2026-11-11,Atta 5kg,7,250,Bhopal
+2026-11-17,Biscuit,1,20,Hyderabad
+2026-11-23,Tel 1L,4,180,Pune
+2026-11-16,Atta 5kg,6,250,Jabalpur
+2026-11-13,Atta 5kg,1,250,Hyderabad
+2026-11-05,Biscuit,1,20,Pune
+2026-11-08,Tel 1L,4,180,Hyderabad
+2026-11-07,Atta 5kg,5,250,Bhopal
+2026-11-30,Chawal 5kg,1,400,Jabalpur
+2026-11-01,Biscuit,7,20,Bhopal
+2026-11-08,Tel 1L,10,180,Jabalpur
+2026-11-11,Chawal 5kg,4,400,Bhopal
+2026-11-14,Tel 1L,6,180,Bhopal
+2026-11-06,Biscuit,3,20,Hyderabad
+2026-11-12,Atta 5kg,5,250,Bhopal
+2026-11-05,Chawal 5kg,2,400,Bhopal
+2026-11-10,Chawal 5kg,4,400,Hyderabad
+2026-11-09,Chawal 5kg,2,400,Hyderabad
+2026-11-22,Biscuit,5,20,Bhopal
+2026-11-09,Biscuit,10,20,Bhopal
+2026-11-29,Tel 1L,1,180,Jabalpur
+2026-11-11,Biscuit,4,20,Hyderabad
+2026-11-09,Chai 250g,1,120,Jabalpur
+2026-11-07,Chawal 5kg,2,400,Bhopal
+2026-11-14,Chawal 5kg,1,400,Bhopal
+2026-11-24,Biscuit,4,20,Hyderabad
+2026-11-11,Biscuit,5,20,Bhopal
+2026-11-23,Atta 5kg,9,250,Bhopal
+2026-11-30,Tel 1L,6,180,Jabalpur
+2026-11-20,Atta 5kg,2,250,Bhopal
+2026-11-10,Tel 1L,4,180,Pune
+2026-11-15,Atta 5kg,3,250,Jabalpur
+2026-11-08,Chawal 5kg,7,400,Bhopal
+2026-11-17,Chawal 5kg,4,400,Jabalpur
+2026-11-02,Atta 5kg,4,250,Bhopal
+2026-11-01,Tel 1L,3,180,Hyderabad
+2026-11-05,Atta 5kg,9,250,Pune
+2026-11-07,Biscuit,3,20,Bhopal
+2026-11-04,Tel 1L,9,180,Pune
+2026-11-06,Chai 250g,7,120,Pune
+2026-11-20,Atta 5kg,8,250,Bhopal
+2026-11-16,Atta 5kg,1,250,Pune
+2026-11-20,Tel 1L,4,180,Bhopal
+2026-11-07,Biscuit,5,20,Jabalpur
+2026-11-06,Tel 1L,3,180,Jabalpur
+2026-11-06,Atta 5kg,6,250,Pune
+2026-11-03,Chai 250g,3,120,Bhopal
+2026-11-18,Tel 1L,1,180,Bhopal
+2026-11-14,Biscuit,4,20,Hyderabad
+2026-11-16,Chai 250g,8,120,Jabalpur
+2026-11-10,Tel 1L,4,180,Hyderabad
+2026-11-08,Biscuit,6,20,Pune
+2026-11-03,Chai 250g,10,120,Jabalpur
+2026-11-27,Chawal 5kg,3,400,Jabalpur
+2026-11-13,Atta 5kg,8,250,Pune
+2026-11-10,Biscuit,3,20,Hyderabad
+2026-11-12,Tel 1L,1,180,Pune
+2026-11-14,Chawal 5kg,7,400,Bhopal
+2026-11-07,Biscuit,3,20,Bhopal
+2026-11-16,Atta 5kg,8,250,Jabalpur
+2026-11-03,Tel 1L,9,180,Jabalpur
+2026-11-28,Atta 5kg,10,250,Hyderabad
+2026-11-05,Atta 5kg,9,250,Pune
+2026-11-18,Tel 1L,9,180,Hyderabad
+2026-11-24,Biscuit,5,20,Pune
+2026-11-15,Tel 1L,3,180,Bhopal
+2026-11-05,Chai 250g,7,120,Pune
+2026-11-24,Chawal 5kg,3,400,Jabalpur
+2026-11-10,Chai 250g,2,120,Hyderabad
+2026-11-16,Biscuit,7,20,Hyderabad
+2026-11-28,Chai 250g,8,120,Pune
+2026-11-11,Biscuit,4,20,Bhopal
+2026-11-16,Chai 250g,3,120,Bhopal
+2026-11-04,Atta 5kg,1,250,Pune
+2026-11-07,Biscuit,4,20,Bhopal
+2026-11-04,Biscuit,6,20,Jabalpur
+2026-11-27,Atta 5kg,2,250,Pune
+2026-11-22,Atta 5kg,10,250,Bhopal
+2026-11-16,Tel 1L,7,180,Bhopal
+2026-11-13,Chai 250g,5,120,Pune
+2026-11-25,Chawal 5kg,3,400,Pune
+2026-11-27,Chai 250g,10,120,Bhopal
+2026-11-25,Atta 5kg,9,250,Pune
+2026-11-27,Chai 250g,10,120,Hyderabad
+2026-11-14,Chai 250g,4,120,Hyderabad
+2026-11-07,Atta 5kg,10,250,Jabalpur
+2026-11-11,Biscuit,6,20,Pune
+2026-11-13,Chai 250g,7,120,Hyderabad
+2026-11-15,Chawal 5kg,2,400,Jabalpur
+2026-11-30,Tel 1L,5,180,Bhopal
+2026-11-10,Atta 5kg,7,250,Bhopal
+2026-11-21,Chai 250g,2,120,Pune
+2026-11-19,Chawal 5kg,8,400,Jabalpur
+2026-11-28,Tel 1L,7,180,Hyderabad
+2026-11-15,Chai 250g,6,120,Pune
+2026-11-28,Chai 250g,5,120,Jabalpur
+2026-11-24,Biscuit,8,20,Pune
+2026-11-01,Chai 250g,2,120,Bhopal
+2026-11-19,Chai 250g,7,120,Pune
+2026-11-27,Chai 250g,6,120,Jabalpur
+2026-11-20,Atta 5kg,5,250,Hyderabad
+2026-11-24,Biscuit,1,20,Hyderabad
+2026-11-01,Atta 5kg,5,250,Jabalpur
+2026-11-29,Tel 1L,10,180,Pune
+2026-11-16,Biscuit,8,20,Pune
+2026-11-19,Atta 5kg,10,250,Hyderabad
+2026-11-04,Chawal 5kg,6,400,Bhopal
+2026-11-05,Chai 250g,2,120,Pune
+2026-11-09,Chawal 5kg,7,400,Jabalpur
+2026-11-06,Chai 250g,1,120,Bhopal
+2026-11-23,Biscuit,2,20,Pune
+2026-11-27,Tel 1L,5,180,Jabalpur
+2026-11-08,Biscuit,2,20,Bhopal
+2026-11-06,Atta 5kg,3,250,Bhopal
+2026-11-26,Chawal 5kg,2,400,Hyderabad
+2026-11-20,Biscuit,1,20,Pune
+2026-11-05,Chai 250g,1,120,Bhopal
+2026-11-10,Biscuit,1,20,Bhopal
+2026-11-05,Tel 1L,3,180,Pune
+2026-11-08,Chai 250g,4,120,Bhopal
+2026-11-14,Biscuit,8,20,Hyderabad
+2026-11-11,Chai 250g,4,120,Pune
+2026-11-18,Atta 5kg,4,250,Pune
+2026-11-20,Tel 1L,7,180,Bhopal
+2026-11-29,Biscuit,8,20,Pune
+2026-11-10,Chawal 5kg,3,400,Hyderabad
+2026-11-26,Chawal 5kg,10,400,Hyderabad
+2026-11-25,Chawal 5kg,3,400,Pune
+2026-11-28,Biscuit,5,20,Hyderabad
+2026-11-24,Atta 5kg,3,250,Jabalpur
+2026-11-19,Biscuit,9,20,Hyderabad
+2026-11-12,Chai 250g,8,120,Jabalpur
+2026-11-19,Atta 5kg,4,250,Pune
+2026-11-08,Chawal 5kg,6,400,Pune
+2026-11-09,Biscuit,10,20,Hyderabad
+2026-11-04,Biscuit,10,20,Hyderabad
+2026-11-21,Atta 5kg,4,250,Hyderabad
+2026-11-18,Tel 1L,4,180,Pune
+2026-11-26,Chawal 5kg,7,400,Hyderabad
+2026-11-22,Tel 1L,10,180,Jabalpur
+2026-11-28,Biscuit,10,20,Bhopal
+2026-11-16,Atta 5kg,9,250,Pune
+2026-11-23,Chawal 5kg,1,400,Pune
+2026-11-23,Atta 5kg,9,250,Bhopal
+2026-11-07,Biscuit,3,20,Pune
+2026-11-01,Chai 250g,4,120,Jabalpur
+2026-11-29,Biscuit,10,20,Bhopal
+2026-11-20,Chawal 5kg,2,400,Jabalpur
+2026-11-06,Atta 5kg,5,250,Jabalpur
+2026-11-16,Atta 5kg,10,250,Pune
+2026-11-29,Atta 5kg,1,250,Hyderabad
+2026-11-18,Chai 250g,2,120,Pune
+2026-11-11,Biscuit,7,20,Bhopal
+2026-11-16,Atta 5kg,8,250,Pune
+2026-11-28,Biscuit,9,20,Hyderabad
+2026-11-17,Atta 5kg,2,250,Hyderabad
+2026-11-27,Atta 5kg,9,250,Jabalpur
+2026-11-06,Atta 5kg,10,250,Jabalpur
+2026-11-08,Biscuit,9,20,Jabalpur
+2026-11-11,Chawal 5kg,5,400,Bhopal
+2026-11-08,Atta 5kg,6,250,Bhopal
+2026-11-17,Chai 250g,9,120,Hyderabad
+2026-11-08,Tel 1L,10,180,Jabalpur
+2026-11-02,Chawal 5kg,5,400,Jabalpur
+2026-11-23,Biscuit,10,20,Bhopal
+2026-11-26,Chawal 5kg,3,400,Jabalpur
+2026-11-28,Chawal 5kg,9,400,Jabalpur
+2026-11-08,Tel 1L,9,180,Hyderabad
+2026-11-09,Chai 250g,5,120,Bhopal
+2026-11-17,Atta 5kg,4,250,Bhopal
+2026-11-07,Chai 250g,5,120,Hyderabad
+2026-11-08,Atta 5kg,5,250,Pune
+2026-11-17,Chawal 5kg,6,400,Jabalpur
+2026-11-18,Tel 1L,9,180,Jabalpur
+2026-11-27,Chawal 5kg,6,400,Jabalpur
+2026-11-23,Biscuit,8,20,Pune
+2026-11-06,Tel 1L,10,180,Pune
+2026-11-01,Chai 250g,2,120,Pune
+2026-11-27,Biscuit,9,20,Jabalpur
+2026-11-29,Chai 250g,6,120,Pune
+2026-11-07,Atta 5kg,9,250,Hyderabad
+2026-11-14,Atta 5kg,10,250,Bhopal
+2026-11-03,Chawal 5kg,7,400,Hyderabad
+2026-11-20,Chai 250g,2,120,Hyderabad
+2026-11-05,Atta 5kg,8,250,Hyderabad
+2026-11-26,Tel 1L,8,180,Bhopal
+2026-11-08,Chawal 5kg,2,400,Bhopal
+2026-11-08,Atta 5kg,3,250,Jabalpur
+2026-11-28,Tel 1L,6,180,Pune
+2026-11-11,Tel 1L,3,180,Jabalpur
+2026-11-15,Tel 1L,8,180,Jabalpur
+2026-11-24,Chawal 5kg,4,400,Hyderabad
+2026-11-08,Atta 5kg,7,250,Jabalpur
+2026-11-17,Chawal 5kg,1,400,Hyderabad
+2026-11-13,Atta 5kg,3,250,Hyderabad
+2026-11-09,Atta 5kg,4,250,Pune
+2026-11-15,Biscuit,7,20,Hyderabad
+2026-11-23,Tel 1L,2,180,Jabalpur
+2026-11-06,Chawal 5kg,10,400,Hyderabad
+2026-11-27,Atta 5kg,9,250,Jabalpur
+2026-11-28,Atta 5kg,10,250,Pune
+2026-11-09,Chai 250g,9,120,Pune
+2026-11-27,Chai 250g,5,120,Bhopal
+2026-11-02,Chai 250g,1,120,Bhopal
+2026-11-04,Biscuit,4,20,Jabalpur
+2026-11-07,Chawal 5kg,9,400,Hyderabad
+2026-11-13,Tel 1L,7,180,Jabalpur
+2026-11-26,Chawal 5kg,6,400,Jabalpur
+2026-11-09,Chai 250g,3,120,Bhopal
+2026-11-12,Chai 250g,7,120,Bhopal
+2026-11-07,Tel 1L,4,180,Jabalpur
+2026-11-01,Chawal 5kg,8,400,Bhopal
+2026-11-05,Biscuit,2,20,Hyderabad
+2026-11-07,Chawal 5kg,9,400,Hyderabad
+2026-11-10,Chawal 5kg,4,400,Hyderabad
+2026-11-25,Biscuit,5,20,Jabalpur
+2026-11-25,Chai 250g,5,120,Jabalpur
+2026-11-16,Biscuit,5,20,Hyderabad
+2026-11-10,Atta 5kg,1,250,Pune
+2026-11-30,Atta 5kg,2,250,Bhopal
+2026-11-07,Biscuit,2,20,Bhopal
+2026-11-08,Chawal 5kg,9,400,Pune
+2026-11-20,Tel 1L,5,180,Pune
+2026-11-21,Tel 1L,7,180,Bhopal
+2026-11-15,Chawal 5kg,10,400,Jabalpur
+2026-11-01,Biscuit,6,20,Pune
+2026-11-09,Tel 1L,7,180,Bhopal
+2026-11-17,Chai 250g,8,120,Hyderabad
+2026-11-09,Tel 1L,8,180,Hyderabad
+2026-11-04,Chawal 5kg,7,400,Jabalpur
+2026-11-25,Chawal 5kg,2,400,Hyderabad
+2026-11-17,Tel 1L,9,180,Jabalpur
+2026-11-13,Atta 5kg,7,250,Pune
+2026-11-04,Tel 1L,6,180,Pune
+2026-11-15,Biscuit,1,20,Jabalpur
+2026-11-10,Chai 250g,7,120,Pune
+2026-11-21,Biscuit,3,20,Pune
+2026-11-20,Chai 250g,10,120,Pune
+2026-11-19,Chai 250g,4,120,Jabalpur
+2026-11-01,Chawal 5kg,5,400,Pune
+2026-11-27,Chawal 5kg,10,400,Jabalpur
+2026-11-23,Chai 250g,9,120,Jabalpur
+2026-11-19,Atta 5kg,6,250,Pune
+2026-11-16,Atta 5kg,5,250,Pune
+2026-11-28,Biscuit,7,20,Pune
+2026-11-08,Chawal 5kg,8,400,Jabalpur
+2026-11-12,Atta 5kg,5,250,Hyderabad
+2026-11-17,Tel 1L,4,180,Hyderabad
+2026-11-02,Atta 5kg,2,250,Pune
+2026-11-11,Tel 1L,3,180,Bhopal
+2026-11-07,Chai 250g,4,120,Pune
+2026-11-24,Biscuit,2,20,Hyderabad
+2026-11-16,Chawal 5kg,3,400,Pune
+2026-11-21,Chawal 5kg,10,400,Hyderabad
+2026-11-20,Chawal 5kg,3,400,Jabalpur
+2026-11-06,Tel 1L,7,180,Hyderabad
+2026-11-13,Biscuit,8,20,Jabalpur
+2026-11-20,Chai 250g,4,120,Hyderabad
+2026-11-18,Biscuit,10,20,Hyderabad
+2026-11-04,Atta 5kg,2,250,Hyderabad
+2026-11-28,Atta 5kg,3,250,Jabalpur
+2026-11-14,Tel 1L,7,180,Hyderabad
+2026-11-09,Atta 5kg,4,250,Hyderabad
+2026-11-29,Chawal 5kg,9,400,Jabalpur
+2026-11-22,Chai 250g,2,120,Bhopal
+2026-11-10,Chawal 5kg,7,400,Pune
+2026-11-09,Chawal 5kg,1,400,Jabalpur
+2026-11-03,Tel 1L,6,180,Jabalpur
+2026-11-27,Atta 5kg,6,250,Jabalpur
+2026-11-17,Tel 1L,8,180,Pune
+2026-11-04,Chawal 5kg,7,400,Hyderabad
+2026-11-24,Tel 1L,8,180,Pune
+2026-11-09,Chai 250g,5,120,Jabalpur
+2026-11-30,Chawal 5kg,5,400,Bhopal
+2026-11-17,Tel 1L,5,180,Hyderabad
+2026-11-24,Biscuit,9,20,Bhopal
+2026-11-18,Tel 1L,10,180,Hyderabad
+2026-11-11,Atta 5kg,4,250,Jabalpur
+2026-11-22,Chawal 5kg,9,400,Pune
+2026-11-10,Chawal 5kg,5,400,Bhopal
+2026-11-07,Tel 1L,1,180,Bhopal
+2026-11-01,Chai 250g,1,120,Bhopal
+2026-11-15,Chawal 5kg,9,400,Hyderabad
+2026-11-04,Atta 5kg,3,250,Bhopal
+2026-11-15,Atta 5kg,2,250,Jabalpur
+2026-11-25,Chawal 5kg,1,400,Pune
+2026-11-26,Tel 1L,8,180,Hyderabad
+2026-11-15,Chai 250g,1,120,Hyderabad
+2026-11-25,Chawal 5kg,4,400,Pune
+2026-11-04,Chai 250g,5,120,Hyderabad
+2026-11-27,Atta 5kg,1,250,Pune
+2026-11-15,Chawal 5kg,10,400,Bhopal
+2026-11-15,Biscuit,5,20,Jabalpur
+2026-11-15,Chai 250g,10,120,Pune
+2026-11-03,Tel 1L,9,180,Bhopal
+2026-11-15,Chai 250g,5,120,Pune
+2026-11-13,Biscuit,9,20,Bhopal
+2026-11-15,Biscuit,3,20,Jabalpur
+2026-11-11,Chawal 5kg,1,400,Hyderabad
+2026-11-25,Tel 1L,2,180,Jabalpur
+2026-11-10,Biscuit,7,20,Hyderabad
+2026-11-07,Atta 5kg,6,250,Jabalpur
+2026-11-23,Tel 1L,2,180,Pune
+2026-11-09,Atta 5kg,8,250,Bhopal
+2026-11-29,Biscuit,7,20,Pune
+2026-11-19,Chai 250g,2,120,Jabalpur
+2026-11-24,Biscuit,7,20,Bhopal
+2026-11-27,Atta 5kg,9,250,Hyderabad
+2026-11-10,Chawal 5kg,1,400,Hyderabad
+2026-11-22,Chai 250g,1,120,Bhopal
+2026-11-14,Chawal 5kg,5,400,Jabalpur
+2026-11-19,Tel 1L,10,180,Hyderabad
+2026-11-11,Chai 250g,1,120,Hyderabad
+2026-11-26,Atta 5kg,5,250,Jabalpur
+2026-11-04,Tel 1L,9,180,Pune
+2026-11-24,Chai 250g,6,120,Bhopal
+2026-11-04,Chawal 5kg,1,400,Bhopal
+2026-11-05,Tel 1L,1,180,Hyderabad
+2026-11-02,Tel 1L,3,180,Jabalpur
+2026-11-11,Atta 5kg,6,250,Bhopal
+2026-11-10,Chai 250g,1,120,Bhopal
+2026-11-13,Tel 1L,3,180,Pune
+2026-11-01,Tel 1L,10,180,Bhopal
+2026-11-27,Atta 5kg,9,250,Pune
+2026-11-16,Chawal 5kg,3,400,Pune
+2026-11-17,Tel 1L,6,180,Bhopal
+2026-11-11,Biscuit,10,20,Pune
+2026-11-05,Tel 1L,7,180,Bhopal
+2026-11-17,Atta 5kg,2,250,Pune
+2026-11-05,Chai 250g,7,120,Pune
+2026-11-28,Biscuit,2,20,Hyderabad
+2026-11-18,Chawal 5kg,2,400,Jabalpur
+2026-11-25,Atta 5kg,4,250,Hyderabad
+2026-11-20,Atta 5kg,7,250,Hyderabad
+2026-11-15,Chawal 5kg,8,400,Bhopal
+2026-11-23,Biscuit,6,20,Hyderabad
+2026-11-24,Atta 5kg,1,250,Jabalpur
+2026-11-22,Chawal 5kg,2,400,Bhopal
+2026-11-05,Tel 1L,3,180,Bhopal
+2026-11-01,Atta 5kg,8,250,Hyderabad
+2026-11-28,Biscuit,3,20,Hyderabad
+2026-11-03,Chawal 5kg,7,400,Hyderabad
+2026-11-17,Chawal 5kg,3,400,Bhopal
+2026-11-03,Biscuit,8,20,Jabalpur
+2026-11-11,Chai 250g,6,120,Hyderabad
+2026-11-29,Chai 250g,2,120,Pune
+2026-11-07,Tel 1L,10,180,Jabalpur
+2026-11-21,Chai 250g,1,120,Pune
+2026-11-03,Biscuit,1,20,Bhopal
+2026-11-11,Tel 1L,4,180,Jabalpur
+2026-11-29,Tel 1L,5,180,Jabalpur
+2026-11-06,Chai 250g,3,120,Pune
+2026-11-25,Chawal 5kg,3,400,Bhopal
+2026-11-07,Biscuit,8,20,Hyderabad
+2026-11-30,Atta 5kg,9,250,Hyderabad
+2026-11-21,Biscuit,4,20,Jabalpur
+2026-11-18,Chawal 5kg,6,400,Bhopal
+2026-11-24,Atta 5kg,1,250,Hyderabad
+2026-11-14,Tel 1L,7,180,Bhopal
+2026-11-03,Chai 250g,5,120,Bhopal
+2026-11-23,Chawal 5kg,2,400,Jabalpur
+2026-11-11,Chawal 5kg,4,400,Jabalpur
+2026-11-15,Atta 5kg,9,250,Pune
+2026-11-03,Atta 5kg,8,250,Hyderabad
+2026-11-27,Atta 5kg,6,250,Hyderabad
+2026-11-27,Tel 1L,10,180,Pune
+2026-11-16,Atta 5kg,8,250,Bhopal
+2026-11-05,Chai 250g,1,120,Pune
+2026-11-16,Chai 250g,5,120,Pune
+2026-11-08,Chai 250g,2,120,Pune
+2026-11-03,Chai 250g,9,120,Jabalpur
+2026-11-24,Chawal 5kg,4,400,Pune
+2026-11-26,Biscuit,10,20,Jabalpur
+2026-11-02,Tel 1L,9,180,Hyderabad
+2026-11-26,Chai 250g,7,120,Hyderabad
+2026-11-16,Chai 250g,5,120,Pune
+2026-11-15,Atta 5kg,10,250,Hyderabad
+2026-11-07,Tel 1L,3,180,Pune
+2026-11-03,Chawal 5kg,4,400,Pune
+2026-11-08,Atta 5kg,6,250,Bhopal
+2026-11-25,Chai 250g,2,120,Jabalpur
+2026-11-04,Tel 1L,2,180,Jabalpur
+2026-11-02,Chawal 5kg,3,400,Bhopal
+2026-11-26,Tel 1L,7,180,Bhopal
+2026-11-11,Biscuit,3,20,Jabalpur
+2026-11-04,Chai 250g,9,120,Pune
+2026-11-21,Biscuit,7,20,Bhopal
+2026-11-15,Atta 5kg,8,250,Bhopal
+2026-11-04,Atta 5kg,1,250,Jabalpur
+2026-11-17,Chai 250g,7,120,Hyderabad
+2026-11-23,Chawal 5kg,5,400,Jabalpur
+2026-11-28,Chawal 5kg,6,400,Pune
+2026-11-14,Atta 5kg,8,250,Bhopal
+2026-11-23,Biscuit,2,20,Bhopal
+2026-11-21,Tel 1L,8,180,Jabalpur
+2026-11-27,Atta 5kg,5,250,Pune
+2026-11-23,Biscuit,2,20,Jabalpur
+2026-11-21,Biscuit,1,20,Hyderabad
+2026-11-12,Chai 250g,1,120,Pune
+2026-11-30,Atta 5kg,9,250,Hyderabad
+2026-11-15,Tel 1L,8,180,Hyderabad
+2026-11-25,Atta 5kg,2,250,Jabalpur
+2026-11-21,Chai 250g,1,120,Bhopal
+2026-11-12,Biscuit,4,20,Hyderabad
+2026-11-25,Chawal 5kg,10,400,Hyderabad
+2026-11-09,Tel 1L,10,180,Pune
+2026-11-26,Tel 1L,7,180,Hyderabad
+2026-11-27,Atta 5kg,5,250,Pune
+2026-11-28,Tel 1L,7,180,Jabalpur
+2026-11-05,Chawal 5kg,2,400,Jabalpur
+2026-11-12,Tel 1L,4,180,Hyderabad
+2026-11-21,Chai 250g,6,120,Pune
+2026-11-06,Atta 5kg,1,250,Jabalpur
+2026-11-17,Atta 5kg,3,250,Hyderabad
+2026-11-18,Chawal 5kg,5,400,Hyderabad
+2026-11-06,Atta 5kg,3,250,Jabalpur
+2026-11-06,Chai 250g,2,120,Jabalpur
+2026-11-21,Tel 1L,2,180,Bhopal
+2026-11-27,Tel 1L,9,180,Bhopal
+2026-11-19,Biscuit,5,20,Jabalpur
+2026-11-15,Biscuit,6,20,Bhopal
+2026-11-03,Tel 1L,3,180,Pune
+2026-11-03,Tel 1L,4,180,Hyderabad
+2026-11-03,Atta 5kg,9,250,Bhopal
+2026-11-09,Chai 250g,3,120,Pune
+2026-11-30,Tel 1L,7,180,Bhopal
+2026-11-22,Tel 1L,1,180,Pune
+2026-11-08,Atta 5kg,10,250,Jabalpur
+2026-11-25,Atta 5kg,6,250,Hyderabad
+2026-11-23,Chawal 5kg,2,400,Bhopal
+2026-11-11,Chai 250g,2,120,Hyderabad
+2026-11-29,Tel 1L,4,180,Pune
+2026-11-12,Chai 250g,1,120,Jabalpur
+2026-11-27,Atta 5kg,6,250,Jabalpur
+2026-11-02,Chawal 5kg,9,400,Pune
+2026-11-04,Chai 250g,9,120,Pune
+2026-11-05,Biscuit,5,20,Hyderabad
+2026-11-12,Chai 250g,2,120,Hyderabad
+2026-11-23,Chai 250g,5,120,Bhopal
+2026-11-29,Chai 250g,10,120,Jabalpur
+2026-11-02,Tel 1L,6,180,Bhopal
+2026-11-05,Chai 250g,1,120,Bhopal
+2026-11-06,Chawal 5kg,1,400,Pune
+2026-11-19,Chawal 5kg,2,400,Jabalpur
+2026-11-11,Atta 5kg,7,250,Bhopal
+2026-11-10,Tel 1L,2,180,Hyderabad
+2026-11-27,Biscuit,9,20,Pune
+2026-11-29,Tel 1L,2,180,Pune
+2026-11-18,Atta 5kg,8,250,Hyderabad
+2026-11-10,Biscuit,3,20,Pune
+2026-11-10,Atta 5kg,2,250,Hyderabad
+2026-11-21,Atta 5kg,7,250,Jabalpur
+2026-11-17,Tel 1L,8,180,Hyderabad
+2026-11-07,Chai 250g,5,120,Pune
+2026-11-19,Biscuit,2,20,Hyderabad
+2026-11-07,Chawal 5kg,7,400,Pune
+2026-11-30,Tel 1L,2,180,Hyderabad
+2026-11-29,Biscuit,9,20,Hyderabad
+2026-11-02,Chawal 5kg,3,400,Jabalpur
+2026-11-03,Tel 1L,4,180,Jabalpur
+2026-11-01,Tel 1L,7,180,Bhopal
+2026-11-29,Tel 1L,4,180,Pune
+2026-11-16,Chai 250g,1,120,Pune
+2026-11-15,Biscuit,9,20,Bhopal
+2026-11-08,Biscuit,9,20,Hyderabad
+2026-11-08,Chai 250g,5,120,Jabalpur
+2026-11-14,Atta 5kg,4,250,Bhopal
+2026-11-04,Tel 1L,2,180,Hyderabad
+2026-11-13,Chawal 5kg,5,400,Pune
+2026-11-08,Tel 1L,3,180,Jabalpur
+2026-11-06,Biscuit,1,20,Bhopal
+2026-11-08,Tel 1L,2,180,Jabalpur
+2026-11-14,Chai 250g,5,120,Pune
+2026-11-10,Tel 1L,2,180,Pune
+2026-11-08,Atta 5kg,6,250,Jabalpur
+2026-11-29,Chawal 5kg,2,400,Hyderabad
+2026-11-08,Biscuit,2,20,Jabalpur
+2026-11-04,Atta 5kg,7,250,Jabalpur
+2026-11-01,Chai 250g,10,120,Bhopal
+2026-11-14,Chai 250g,6,120,Hyderabad
+2026-11-16,Atta 5kg,10,250,Hyderabad
+2026-11-08,Biscuit,2,20,Hyderabad
+2026-11-24,Chai 250g,4,120,Jabalpur
+2026-11-12,Chawal 5kg,10,400,Hyderabad
+2026-11-30,Biscuit,3,20,Pune
+2026-11-20,Tel 1L,7,180,Bhopal
+2026-11-01,Chai 250g,6,120,Bhopal
+2026-11-02,Tel 1L,6,180,Hyderabad
+2026-11-13,Chawal 5kg,3,400,Hyderabad
